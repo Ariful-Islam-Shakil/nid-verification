@@ -1,0 +1,5 @@
+__pycache__
+.env
+nid-text
+nids
+.DS_Store

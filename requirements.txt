@@ -1,0 +1,8 @@
+opencv-python
+pytesseract
+pyzbar
+mrz
+google-generativeai
+pillow
+python-dotenv
+dateparser
